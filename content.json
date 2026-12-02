@@ -1,0 +1,436 @@
+{
+  "meta": {
+    "title": "Kush’s Workspace"
+  },
+  "logo": {
+    "alt": "Kush’s Workspace"
+  },
+  "sticker": {
+    "under": "with help from Claude and ChatGPT."
+  },
+  "hero": {
+    "tagline": "Curious about how things work under the hood—and stubborn enough to build my own versions of them."
+  },
+  "nav": {
+    "work": "Projects",
+    "about": "About / Contact",
+    "branding": "Projects",
+    "films": "Workbench",
+    "designs": "Skills",
+    "others": "Other Interests"
+  },
+  "clusters": {
+    "branding": {
+      "title": "Projects",
+      "subtitle": ""
+    },
+    "films": {
+      "title": "Workbench",
+      "subtitle": ""
+    },
+    "designs": {
+      "title": "Skills",
+      "subtitle": ""
+    },
+    "others": {
+      "title": "Other Interests",
+      "subtitle": ""
+    }
+  },
+  "projects": [
+    {
+      "cluster": "branding",
+      "title": "Angareion",
+      "tag": "Embedded Systems | RF & Firmware",
+      "eyebrow": "EMBEDDED SYSTEMS • TELECOMMUNICATIONS",
+      "detailTitle": "Angareion",
+      "brief": "An off-grid, air-gapped communication system engineered to operate entirely independent of cellular or internet infrastructure. Built around LoRa transceivers and custom-written firmware, the system supports 120-character text messaging, real-time voice transmission, and live GPS coordinate sharing over long-range radio frequencies. Designed for high-reliability field communication, it prioritizes low-latency packet handling and resilient peer-to-peer connectivity in remote or compromised environments.",
+      "facts": [
+        {
+          "label": "Domain",
+          "value": "Telecommunications & Defense Tech"
+        },
+        {
+          "label": "Scope",
+          "value": "Custom Firmware | RF Protocol | Hardware Integration"
+        },
+        {
+          "label": "Year",
+          "value": "2026"
+        }
+      ],
+      "art": 0,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/angareion.png",
+      "blocks": []
+    },
+    {
+      "cluster": "branding",
+      "title": "Project 1704",
+      "tag": "IoT | Embedded Hardware",
+      "eyebrow": "IOT • INTERACTIVE HARDWARE",
+      "detailTitle": "Project 1704",
+      "brief": "A paired, bidirectional IoT light installation designed to bridge physical distance through ambient visual feedback. Each node pairs an ESP32-S3 Mini with a 16×16 WS2812B addressable LED matrix, running WLED alongside an MQTT messaging layer for real-time state synchronization. Pressing a physical trigger on one unit immediately transmits a payload over the broker to render custom pixel animations on the paired device, turning simple hardware inputs into shared, tangible interactions.",
+      "facts": [
+        {
+          "label": "Domain",
+          "value": "Consumer IoT & Connected Devices"
+        },
+        {
+          "label": "Scope",
+          "value": "ESP32 Firmware | MQTT Architecture | LED Matrix Control"
+        },
+        {
+          "label": "Year",
+          "value": "2026"
+        }
+      ],
+      "art": 1,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/project-1704.jpg",
+      "blocks": []
+    },
+    {
+      "cluster": "branding",
+      "title": "Cryo Cloud Chamber",
+      "tag": "Experimental Physics | Thermal Design",
+      "eyebrow": "EXPERIMENTAL PHYSICS • THERMAL ENGINEERING",
+      "detailTitle": "Cryo Cloud Chamber",
+      "brief": "A solid-state particle detector constructed to visualize ionizing radiation tracks without relying on dry ice or liquid nitrogen. Using multi-stage Peltier thermoelectric coolers, the system chills a copper baseplate down to -40°C to -50°C, creating a steep thermal gradient that condenses pure isopropyl alcohol into a supersaturated vapor layer. As alpha and beta particles pass through the chamber, they ionize the vapor along their path, leaving visible condensation trails that reveal subatomic activity in real time.",
+      "facts": [
+        {
+          "label": "Domain",
+          "value": "Applied Physics & Instrumentation"
+        },
+        {
+          "label": "Scope",
+          "value": "Thermal Management | Thermodynamics | Detector Fabrication"
+        },
+        {
+          "label": "Year",
+          "value": "2025"
+        }
+      ],
+      "art": 2,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/cryo-chamber.jpg",
+      "blocks": []
+    },
+    {
+      "cluster": "branding",
+      "title": "Hardware & Web Prototypes",
+      "tag": "Hardware | Web Development",
+      "eyebrow": "HARDWARE ENGINEERING • WEB DEVELOPMENT",
+      "detailTitle": "Hardware & Web Prototypes",
+      "brief": "A multidisciplinary collection of functional electronics and software tools built through rapid, hands-on prototyping. Hardware builds include converting a standard computer ATX power supply into a regulated multi-rail benchtop PSU for circuit testing, and designing a custom programmable macropad with tactile switches for CAD and coding workflows. Alongside physical electronics, this sandbox features custom single-page interactive web applications, reflecting an iterative approach to circuit design, soldering, and full-stack problem-solving.",
+      "facts": [
+        {
+          "label": "Domain",
+          "value": "Hardware & Software Prototyping"
+        },
+        {
+          "label": "Scope",
+          "value": "Power Conversion | Custom Peripherals | Web Applications"
+        },
+        {
+          "label": "Year",
+          "value": "2025-26"
+        }
+      ],
+      "art": 3,
+      "size": 1.48,
+      "href": "#",
+      "cover": "",
+      "blocks": []
+    },
+    {
+      "cluster": "films",
+      "title": "Angareion v2",
+      "tag": "Firmware | Audio Codecs & UI",
+      "eyebrow": "ONGOING R&D • EMBEDDED FIRMWARE",
+      "detailTitle": "Angareion v2",
+      "brief": "Active firmware and interface iteration on the off-grid LoRa communication platform. Current development focuses on overhauling the onboard user interface for faster field operation, squashing packet-handling edge-case bugs, and benchmarking low-bitrate audio codecs (such as Codec2) to optimize voice clarity and compression over narrow-bandwidth radio links.",
+      "facts": [
+        {
+          "label": "Focus",
+          "value": "UI Overhaul & Audio Compression"
+        },
+        {
+          "label": "Scope",
+          "value": "Embedded UI | Codec Benchmarking | Firmware Debugging"
+        },
+        {
+          "label": "Year",
+          "value": "2026 — Present"
+        }
+      ],
+      "art": 4,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/angareion.png",
+      "blocks": []
+    },
+    {
+      "cluster": "films",
+      "title": "Tapeless Handycam Mod",
+      "tag": "Hardware Modding | Video Capture",
+      "eyebrow": "ONGOING R&D • HARDWARE RETROFIT",
+      "detailTitle": "Tapeless Handycam Mod",
+      "brief": "A hardware retrofit converting a vintage tape-based camcorder into a modern, solid-state SD card recorder while preserving its authentic CCD sensor look and built-in in-camera effects. The build taps directly into the camera's internal analog/digital video pipeline to bypass failing mechanical tape decks, paired with an integrated external monitor and a custom high-capacity lithium battery pack for extended field shooting.",
+      "facts": [
+        {
+          "label": "Focus",
+          "value": "Solid-State Capture & Power Mod"
+        },
+        {
+          "label": "Scope",
+          "value": "Circuit Reverse-Engineering | Video Capture | Custom Power"
+        },
+        {
+          "label": "Year",
+          "value": "2026 — Present"
+        }
+      ],
+      "art": 5,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/tapeless-handycam.png",
+      "blocks": []
+    },
+    {
+      "cluster": "designs",
+      "title": "Hardware & Embedded",
+      "tag": "Microcontrollers | RF & Prototyping",
+      "eyebrow": "CORE DISCIPLINE • PHYSICAL COMPUTING",
+      "detailTitle": "Hardware & Embedded Systems",
+      "brief": "End-to-end physical system design, bridging low-level circuit prototyping with robust embedded architectures. Experienced in working with ESP32 microcontrollers, LoRa radio transceivers, addressable LED matrices, and thermoelectric cooling setups—taking concepts from breadboard testing and soldering to custom enclosures and field-ready hardware.",
+      "facts": [
+        {
+          "label": "Core Platforms",
+          "value": "ESP32 / ESP32-S3 | LoRa Transceivers | Peltier Thermoelectrics"
+        },
+        {
+          "label": "Scope",
+          "value": "Circuit Prototyping | Soldering & Power | RF Integration | Hardware Modding"
+        },
+        {
+          "label": "Experience",
+          "value": "Multi-Project Applied"
+        }
+      ],
+      "art": 6,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/skill-hardware.jpg",
+      "blocks": []
+    },
+    {
+      "cluster": "designs",
+      "title": "Software & Firmware",
+      "tag": "C/C++ & C# | Linux & Docker",
+      "eyebrow": "CORE DISCIPLINE • CODE & SYSTEMS",
+      "detailTitle": "Software & Firmware",
+      "brief": "Writing bare-metal firmware, backend logic, and web applications tailored to hardware control, automation, and real-time communication. Experienced with C/C++ for microcontroller firmware, packet handling, and MQTT messaging, alongside C#, Java, Python, SQL, and modern web stacks (HTML/CSS, JavaScript, TypeScript) with containerized workflows in Docker and shell scripting in Bash.",
+      "facts": [
+        {
+          "label": "Currently Learning & Exploring",
+          "value": "Actively experimenting with different Linux distributions, hands-on networking configurations, and deeper systems tooling alongside ongoing software and firmware builds."
+        },
+        {
+          "label": "Languages & Stack",
+          "value": "C / C++ | C# | Python | Java | SQL | JS / TypeScript | Bash | Docker"
+        },
+        {
+          "label": "Scope",
+          "value": "Embedded Firmware | IoT & MQTT | Linux & Networking | Web & Containers"
+        },
+        {
+          "label": "Experience",
+          "value": "Multi-Project Applied"
+        }
+      ],
+      "art": 7,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/skill-software.jpg",
+      "blocks": []
+    },
+    {
+      "cluster": "designs",
+      "title": "CAD & Photography",
+      "tag": "3D CAD | Photography",
+      "eyebrow": "CORE DISCIPLINE • ENCLOSURES & IMAGING",
+      "detailTitle": "CAD & Photography",
+      "brief": "Shaping physical hardware enclosures and capturing visual stories through camera work and composition. Focused on designing functional 3D CAD parts and housings for electronics and mods, paired with a strong foundation in photography—framing, lighting, and visual curation across both everyday shots and dedicated project documentation.",
+      "facts": [
+        {
+          "label": "Tools & Mediums",
+          "value": "3D CAD | Digital Photography | Visual Composition"
+        },
+        {
+          "label": "Scope",
+          "value": "Enclosure Design | Hardware Fitment | Photography | Documentation"
+        },
+        {
+          "label": "Experience",
+          "value": "Multi-Project Applied"
+        }
+      ],
+      "art": 8,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/skill-camera.jpg",
+      "blocks": []
+    },
+    {
+      "cluster": "others",
+      "title": "Photography",
+      "tag": "Experimentation | Visual Curation",
+      "eyebrow": "CREATIVE PURSUIT • VISUAL EXPERIMENTATION",
+      "detailTitle": "Photography",
+      "brief": "Treating the camera as a creative sandbox to experiment with framing, lighting, perspectives, and post-processing. Shooting across both mirrorless gear and mobile setups, with a focus on trying new visual techniques, refining composition, and curating cohesive photo sets.",
+      "facts": [
+        {
+          "label": "Focus",
+          "value": "Creative Experimentation & Composition"
+        },
+        {
+          "label": "Scope",
+          "value": "Framing & Lighting | Visual Curation | Color & Editing"
+        },
+        {
+          "label": "Year",
+          "value": "Ongoing"
+        }
+      ],
+      "art": 9,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/photography-soar.png",
+      "blocks": []
+    },
+    {
+      "cluster": "others",
+      "title": "Motorsports",
+      "tag": "Racing | Engineering & Strategy",
+      "eyebrow": "OFF-HOURS • RACING & AUTOMOTIVE",
+      "detailTitle": "Motorsports",
+      "brief": "Following the world of competitive racing—from the split-second pit wall strategy and racecraft to the underlying aerodynamics, telemetry, and mechanical engineering that separate tenths of a second on track.",
+      "facts": [
+        {
+          "label": "Focus",
+          "value": "Race Strategy & Automotive Engineering"
+        },
+        {
+          "label": "Scope",
+          "value": "Championship Tracking | Vehicle Tech | Aerodynamics"
+        },
+        {
+          "label": "Year",
+          "value": "Ongoing"
+        }
+      ],
+      "art": 10,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/formula-one.svg",
+      "blocks": []
+    },
+    {
+      "cluster": "others",
+      "title": "Music & Audio",
+      "tag": "Rock & Alt | Sound & Gear",
+      "eyebrow": "OFF-HOURS • LISTENING & SOUND",
+      "detailTitle": "Music & Audio",
+      "brief": "A constant backdrop to late-night coding and hardware builds, centered heavily around rock and alternative staples alongside deep-dive listening sessions. Paired with an appreciation for clean audio hardware, soundstage tuning, and how digital audio is compressed and transmitted.",
+      "facts": [
+        {
+          "label": "Focus",
+          "value": "Music Discovery & Audio Tech"
+        },
+        {
+          "label": "Scope",
+          "value": "Rock & Alternative | Headphone Audio | Sound Exploration"
+        },
+        {
+          "label": "Year",
+          "value": "Ongoing"
+        }
+      ],
+      "art": 11,
+      "size": 1.48,
+      "href": "#",
+      "cover": "images/music-daft-punk.png",
+      "blocks": []
+    }
+  ],
+  "about": {
+    "title": "About",
+    "p1": "I spend most of my time where low-level code meets physical hardware -soldering circuits, writing firmware, and building weird ideas out of sheer curiosity.",
+    "p2": "Always down for hardware collabs, hackathons, or talking shop.\n\nCurrently pursuing B.Tech CSE (Cybersecurity) at Karnavati University.",
+    "link1": {
+      "label": "Discord",
+      "href": "#discord"
+    },
+    "link2": {
+      "label": "Email",
+      "href": "mailto:kushraval1704@gmail.com"
+    },
+    "link3": {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/kush-raval-98453b448/"
+    }
+  },
+  "viewer": {
+    "back": "← Back"
+  },
+  "ui": {
+    "hint": "drag to explore",
+    "bgMat": "Simple mat",
+    "bgGrid": "Box grid",
+    "more": "More projects"
+  },
+  "layout": {
+    "branding": {
+      "dx": -22,
+      "dy": 1
+    },
+    "films": {
+      "dx": 0,
+      "dy": -48
+    },
+    "designs": {
+      "dx": 42,
+      "dy": -19
+    },
+    "others": {
+      "dx": 109,
+      "dy": -128
+    },
+    "about": {
+      "dx": 34,
+      "dy": -6
+    },
+    "under": {
+      "dx": -15,
+      "dy": -61
+    }
+  },
+  "tsize": {
+    "nav.work": 0.85,
+    "nav.about": 0.85,
+    "nav.resume": 0.85,
+    "sticker.under": 1.45,
+    "about.title": 0.6,
+    "about.link1.label": 1.05
+  },
+  "gridFx": [
+    "drift"
+  ],
+  "bg": "grid",
+  "gridMotion": 40,
+  "items": []
+}
